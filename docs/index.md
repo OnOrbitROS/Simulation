@@ -19,7 +19,7 @@ Space robotics broadly encompasses the application of robots and autonomous syst
 
 !!! note
     You can find more information about this project and other works in our website:
-    [HURO Space Robotics](https://www.huro.ua.es/index.php/research/research-lines/space-robotics)
+    [HURO Space Robotics](https://web.ua.es/en/spacerobotics/ua-space-robotics-lab.html)
 
     &nbsp; <img src="images/linkedin.png" alt="LinkedIn" style="width: 4%;"/>  &nbsp; Follow us on [LinkedIn](https://www.linkedin.com/company/human-robotics-huro/mycompany/) for more updates! 
 
@@ -32,4 +32,8 @@ You are welcome to use this project, but please cite our work so we can keep dev
     Task space control for on-orbit space robotics using a new ROS-based framework. <br>
     Simulation Modelling Practice and Theory, 127(102790), 102790. <br>
     [https://doi.org/10.1016/j.simpat.2023.102790](https://doi.org/10.1016/j.simpat.2023.102790)
+
+!!! important
+    This research was supported by the grant CIAICO/2022/077 “Plataforma de control y simulación de código abierto para escenarios de robótica de servicio en órbita” (Programa AICO 2023, Conselleria de Innovación, Universidades, Ciencia y Sociedad Digital de la Generalitat Valenciana, Spain).
+
 
